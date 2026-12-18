@@ -822,6 +822,18 @@ ninja.data = [{
           section: "News",},{id: "news-released-lwm-temporal",
           title: 'Released LWM-Temporal',
           description: "",
+          section: "News",},{id: "news-started-my-research-internship-at-teraspatial-building-the-agent-layer-of-teratwin-an-ai-driven-wireless-digital-twin",
+          title: 'Started my research internship at TeraSpatial, building the agent layer of TeraTwin, an...',
+          description: "",
+          section: "News",},{id: "news-released-lwm-cde-a-representation-space-for-wireless-data-reasoning-and-transferability-on-arxiv",
+          title: 'Released LWM-CDE, a representation space for wireless data reasoning and transferability, on arXiv...',
+          description: "",
+          section: "News",},{id: "news-lwm-tf-our-wireless-foundation-model-on-5g-nr-time-frequency-resource-grids-was-accepted-to-the-ieee-journal-of-selected-topics-in-signal-processing",
+          title: 'LWM-TF, our wireless foundation model on 5G NR time-frequency resource grids, was accepted...',
+          description: "",
+          section: "News",},{id: "news-dimte-our-directed-model-transfer-estimator-for-wireless-datasets-was-accepted-at-iclr-2027",
+          title: 'DiMTE, our directed model-transfer estimator for wireless datasets, was accepted at ICLR 2027...',
+          description: "",
           section: "News",},{id: "projects-large-wireless-model-lwm-foundation-stack",
           title: 'Large Wireless Model (LWM) Foundation Stack',
           description: "A universal wireless representation learner covering baseband, spectrogram, and ray-tracing modalities.",
@@ -843,6 +855,13 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/CV_Sadjad_Alikhani.pdf", "_blank");
+        },
+      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
