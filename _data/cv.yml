@@ -13,16 +13,23 @@
       value: https://github.com/sadjadalikhani
     - name: Google Scholar
       value: https://scholar.google.com/citations?user=PKjnTR4AAAAJ
-    - name: Research Group
+    - name: Hugging Face
+      value: https://huggingface.co/wi-lab
+    - name: LWM Website
       value: https://lwm-wireless.net/
+
+- title: Summary
+  type: list
+  contents:
+    - "PhD candidate working on wireless communications, representation learning, and digital twins. Built LWM, the first pre-trained foundation model for wireless channels (5,000+ Hugging Face downloads, U.S. patent application); 250+ citations; first-author ICLR paper; research internships at Nokia Bell Labs and TeraSpatial."
 
 - title: Research Interests
   type: list
   contents:
-    - Wireless communications
-    - Mathematical optimization
-    - Machine learning
-    - Digital twins
+    - Foundation models for wireless communication and sensing
+    - Digital twins and sim-to-real calibration
+    - Dataset similarity and transferability for wireless ML
+    - Agentic AI for network optimization
 
 - title: Education
   type: time_table
@@ -31,95 +38,113 @@
       institution: Arizona State University, Tempe, United States
       year: Jan 2024 - Present
       description:
-        - "GPA: 3.97/4.00"
         - "Supervisor: Professor Ahmed Alkhateeb"
     - title: Master of Science in Communications Engineering
       institution: University of Tehran, Tehran, Iran
       year: Nov 2020 - Sep 2023
       description:
-        - "GPA: 3.75/4.00"
-        - "Thesis: Joint active and passive beamforming via reduced channel state information in reconfigurable intelligent surface assisted multiuser multiple input multiple output systems."
+        - "Thesis: Joint active and passive beamforming with reduced CSI in RIS-aided multiuser MIMO systems"
         - "Supervisor: Professor Amir Masoud Rabiei"
     - title: Bachelor of Science in Electrical Engineering
       institution: Ferdowsi University of Mashhad, Mashhad, Iran
       year: Sep 2016 - Sep 2020
       description:
-        - "GPA: 3.19/4.00"
-        - "Thesis: Detection, demodulation, and displaying digital video broadcasting terrestrial television signals with software defined radio."
+        - "Thesis: Detection, demodulation, and displaying digital video broadcasting terrestrial television signals with software defined radio"
         - "Supervisor: Professor Mehdi Saberi"
+
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Research Associate, Wireless Intelligence Lab (Professor Ahmed Alkhateeb)
+      institution: Arizona State University, Tempe, United States
+      year: Jan 2024 - Present
+      description:
+        - "Foundation models: Built LWM, the first pre-trained foundation model for wireless channels, and led its extension into a model family spanning temporal, spectrogram, time-frequency, and representation-space variants; released publicly on Hugging Face with more than 5,000 downloads and filed as a U.S. patent application."
+        - "Transferability: Co-developed a dataset similarity framework for wireless ML and extended it into DiMTE (ICLR 2027), a directed transfer-risk estimator that ranks candidate training datasets by predicted performance on the target deployment, without training a model per dataset."
+        - "Digital twins: Developed methods that treat a ray-traced replica of a real site as a prior on its wireless channels, replacing costly over-the-air acquisition and calibrating it with sparse real measurements to close the sim-to-real gap."
+    - title: Research Intern (full-time Jun-Aug 2026, part-time Aug 2026 - Jan 2027)
+      institution: TeraSpatial, Palo Alto, United States (Remote)
+      year: Jun 2026 - Jan 2027
+      description:
+        - "Agentic AI: Developed the agent layer of TeraTwin, TeraSpatial's AI-driven wireless digital twin: agents that plan and execute network optimization studies end to end and learn from their outcomes, rather than only answering questions."
+        - "Indoor network calibration and planning: Developed and stress-tested the twin's greenfield and brownfield optimization workflows and applied them for enterprise customers, calibrating site-specific twins against their site surveys."
+        - "Customer collaboration: Worked directly with enterprise customers in regular meetings, scoping requirements, presenting study results, and iterating with their teams on recommendations fitted to their resources and coverage needs."
+        - "Platform integrations: Extended the twin's reach by integrating open-source RAN stacks and non-terrestrial network models into the cloud pipeline."
+    - title: Research Intern
+      institution: Nokia Bell Labs, Murray Hill, United States (Remote)
+      year: Jun 2025 - Aug 2025
+      description:
+        - "Multi-modal digital twins: Built a pipeline for generating site-specific multi-modal digital twin datasets and pretrained a model that uses the static scene as a prior, closing the gap between low- and high-resolution multi-view sensing."
+    - title: Research Assistant (Professor Ralf Müller)
+      institution: University of Erlangen-Nuremberg, Erlangen, Germany (Remote)
+      year: Sep 2022 - Nov 2022
+      description:
+        - "RIS precoding: Designed precoding algorithms for RIS-aided MIMO under limited CSI using convex optimization."
 
 - title: Publications
   type: time_table
   contents:
+    - year: 2027
+      items:
+        - "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, DiMTE: Directed model-transfer estimation for wireless datasets, in International Conference on Learning Representations (ICLR)."
+        - "N. Kim, S. Alikhani, and A. Alkhateeb, LWM-TF: A wireless foundation model on 5G NR time-frequency resource grids, in IEEE Journal of Selected Topics in Signal Processing (to appear), arXiv:2610.21013."
     - year: 2026
       items:
-        - "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, LWM-Temporal: Sparse spatio-temporal attention for wireless channel representation learning, submitted to IEEE ICC."
-        - "N. Kim, S. Alikhani, and A. Alkhateeb, LWM-Spectro: A foundation model for wireless baseband signal spectrograms, submitted to IEEE ICC."
+        - "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, LWM-CDE: A representation space for wireless data reasoning and transferability, arXiv preprint arXiv:2605.24077."
+        - "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, LWM-Temporal: Sparse spatio-temporal attention for wireless channel representation learning, in IEEE ICC."
+        - "N. Kim, S. Alikhani, and A. Alkhateeb, LWM-Spectro: A foundation model for wireless baseband signal spectrograms, in IEEE ICC."
+        - "J. Morais, S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, Wireless dataset similarity: Measuring distances in supervised and unsupervised machine learning, arXiv preprint arXiv:2601.01023."
     - year: 2025
       items:
         - "S. Alikhani, G. Charan, and A. Alkhateeb, LWM: A pre-trained wireless foundation model for universal feature extraction, in IEEE ICMLCN, pp. 1-6."
         - "S. Alikhani and A. Alkhateeb, Digital twin aided channel estimation: Zone specific subspace prediction and calibration, in IEEE ICMLCN, pp. 1-6."
     - year: 2024
       items:
-        - "S. Alikhani, G. Charan, and A. Alkhateeb, Large wireless model: A foundation model for wireless channels, arXiv preprint arXiv:2411.08872."
-        - "J. Morais, S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, A dataset similarity evaluation framework for wireless communications and sensing, in Asilomar Conference on Signals, Systems, and Computers, Pacific Grove, California, United States."
+        - "S. Alikhani, G. Charan, and A. Alkhateeb, Large wireless model (LWM): A foundation model for wireless channels, arXiv preprint arXiv:2411.08872."
+        - "J. Morais, S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, A dataset similarity evaluation framework for wireless communications and sensing, in Asilomar Conference on Signals, Systems, and Computers."
         - "S. Alikhani and A. Alkhateeb, Digital twin aided reconfigurable intelligent surface communication: Robust beamforming and interference management, in IEEE VTC, pp. 1-6."
         - "S. Alikhani and A. Alkhateeb, Digital twin for spectrum sharing and coexistence: Coordinating the uncoordinated, in IEEE SPAWC, pp. 796-800."
 
-- title: Research Experience
+- title: Patents
   type: time_table
   contents:
-    - title: Research Associate, Wireless Intelligence Lab
-      institution: Arizona State University, Tempe, United States
-      year: Jan 2024 - Present
-      description:
-        - "Focus: Foundation models for wireless channels, digital twin aided systems, and dataset similarity."
-    - title: Research Intern
-      institution: Nokia Bell Labs, Murray Hill, United States (Remote)
-      year: Jun 2025 - Aug 2025
-      description:
-        - "Focus: Developed a large-scale multimodal digital twin dataset pipeline and used it to pretrain environment-aware foundation models for communication and sensing."
-    - title: Research Assistant
-      institution: University of Erlangen-Nuremberg, Erlangen, Germany (Remote)
-      year: Sep 2022 - Nov 2022
-      description:
-        - "Focus: Designed and simulated algorithms for RIS-aided MIMO communication under limited CSI."
-        - "Advisor: Professor Ralf Mueller"
+    - year: 2026
+      items:
+        - "A. Alkhateeb, S. Alikhani, and G. Charan, Large wireless model (LWM): A foundation model for wireless environments, U.S. Patent Application No. 19/333,849."
 
 - title: Service and Teaching Experience
   type: time_table
   contents:
     - title: Competition Organizer
-      institution: Arizona State University, Tempe, United States
+      institution: Arizona State University and ITU, Tempe, United States
       year: May 2025 - Oct 2025
       description:
-        - "LWMMulti-Task Optimization Challenge: Co-organized the ITU Large Wireless Models challenge, prepared the competition package, supported participants, and evaluated submissions from 65 teams."
+        - "LWM Multi-Task Optimization Challenge: Co-organized the ITU Large Wireless Models challenge: built the competition package of datasets and baselines, supported participants, and evaluated submissions from 65 teams."
+        - "Closing talk: Delivered the closing talk at the ITU-hosted event in Johannesburg, South Africa (remote), presenting the challenge results and announcing the winners."
     - title: Peer Reviewer
-      institution: Arizona State University, Tempe, United States
+      institution: IEEE Journals and Conferences
       year: Jan 2024 - Present
       description:
-        - "Journals: IEEE TCCN, IEEE TCOM, IEEE TSP, IEEE TWC."
-        - "Conferences: IEEE SPAWC, IEEE ICC."
+        - "Journals: TWC (13), TCOM (8), TCCN (4), TSP (3), TMLCN (3), TGCN (2), JSAC, JSTSP, WCL, OJ-COMS (1 each)."
+        - "Conferences: SPAWC, ICC, ICCCN."
     - title: Teaching Assistant
       institution: University of Tehran, Tehran, Iran
       year: Sep 2022 - Jan 2023
       description:
         - "Courses: Neural Networks, Advanced Communication Theory."
-        - "Responsibilities: Prepared a hands-on introduction to reinforcement learning with Python, designed assignments, and graded work for more than 80 students."
+        - "Responsibilities: Designed a hands-on Python reinforcement learning module and graded coursework for 80+ students."
     - title: Teaching Assistant
       institution: Ferdowsi University of Mashhad, Mashhad, Iran
       year: Sep 2017 - Jan 2021
       description:
-        - "Courses: Electrical Circuits, Signals and Systems, Principles of Communication Systems, Principles of Electrical Engineering, General Mathematics."
-        - "Responsibilities: Tutored approximately 60 students per semester, supported weekly sessions, graded assignments, and prepared quizzes and projects."
+        - "Courses: Electrical Circuits, Signals and Systems, Principles of Communication Systems."
+        - "Responsibilities: Tutored 60+ students per semester, led problem-solving sessions, and prepared quizzes and projects."
 
 - title: Skills
   type: map
   contents:
     - name: Technical
-      value: Python, MATLAB, PyTorch, TensorFlow, CVX, Wireless InSite, Sionna-RT, CARLA Simulator, Blender
-    - name: Soft
-      value: Problem solving, teamwork, communication, leadership, adaptability
+      value: Python, MATLAB; PyTorch, TensorFlow, Hugging Face Transformers, CVX; Wireless InSite, Sionna-RT, CARLA Simulator, Blender; OpenAirInterface, O-RAN RIC
 
 - title: Awards and Honors
   type: time_table
@@ -130,24 +155,3 @@
     - year: Sep 2020
       items:
         - "Finalist, Iranian Electrical Engineering Olympiad."
-
-- title: Selected Academic Projects
-  type: list
-  contents:
-    - "Precoding with reduced CSI in RIS-aided MIMO: Studied precoding strategies for RIS-assisted MIMO systems under limited CSI using convex optimization."
-    - "Proactive eavesdropping in RIS-assisted communications: Developed optimization-based methods for proactive eavesdropping using alternating optimization and semidefinite relaxation."
-    - "Music genre classification and clustering: Built a dataset of Persian songs, extracted features, and performed supervised and unsupervised learning for music genre analysis."
-    - "Low-complexity non-convex optimization: Designed an RL-based algorithm to solve non-convex optimization problems in RIS-aided communications and compared it with conventional methods."
-    - "Simulation of signal processing papers: Reproduced results on semi-blind channel estimation and adaptive beamforming using MATLAB simulations."
-    - "Smart restaurant model: Designed a prototype with a website, RFID-based entry, database-backed ordering, and a customer notification pipeline."
-    - "Detection and demodulation of digital video broadcasting terrestrial signals: Implemented demodulation, error correction, and decompression with software defined radio."
-    - "Network design: Designed and simulated network architectures with VLANs, spanning tree, subnetting, trunking, FTP, and OSPF routing in Cisco Packet Tracer."
-
-- title: Selected Courses
-  type: list
-  contents:
-    - Mathematical Foundations of Machine Learning
-    - Neural Networks
-    - Machine Learning
-    - Adaptive Filters Theory
-    - Detection and Estimation Theory

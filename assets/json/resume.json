@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Sadjad Alikhani",
-    "label": "Ph.D. Student in Electrical Engineering",
+    "label": "Ph.D. Candidate in Electrical Engineering",
     "image": "",
     "email": "alikhani@asu.edu",
     "phone": "",
     "url": "https://sadjadalikhani.github.io/",
-    "summary": "Ph.D. student at Arizona State University working with Professor Ahmed Alkhateeb on wireless foundation models, digital twins, and data-centric evaluation for communication and sensing.",
+    "summary": "PhD candidate working on wireless communications, representation learning, and digital twins. Built LWM, the first pre-trained foundation model for wireless channels (5,000+ Hugging Face downloads, U.S. patent application); 250+ citations; first-author ICLR paper; research internships at Nokia Bell Labs and TeraSpatial.",
     "location": {
       "city": "Tempe",
       "countryCode": "US",
@@ -32,6 +32,11 @@
         "network": "Google Scholar",
         "username": "PKjnTR4AAAAJ",
         "url": "https://scholar.google.com/citations?user=PKjnTR4AAAAJ"
+      },
+      {
+        "network": "LWM",
+        "username": "lwm-wireless.net",
+        "url": "https://lwm-wireless.net/"
       }
     ]
   },
@@ -44,7 +49,23 @@
       "endDate": "",
       "summary": "Advisor: Professor Ahmed Alkhateeb",
       "highlights": [
-        "Focus: Foundation models for wireless channels, digital twin aided systems, and dataset similarity."
+        "Foundation models: Built LWM, the first pre-trained foundation model for wireless channels, and led its extension into a model family spanning temporal, spectrogram, time-frequency, and representation-space variants; released publicly on Hugging Face with more than 5,000 downloads and filed as a U.S. patent application.",
+        "Transferability: Co-developed a dataset similarity framework for wireless ML and extended it into DiMTE (ICLR 2027), a directed transfer-risk estimator that ranks candidate training datasets by predicted performance on the target deployment, without training a model per dataset.",
+        "Digital twins: Developed methods that treat a ray-traced replica of a real site as a prior on its wireless channels, replacing costly over-the-air acquisition and calibrating it with sparse real measurements to close the sim-to-real gap."
+      ]
+    },
+    {
+      "name": "TeraSpatial, Palo Alto, United States (Remote)",
+      "position": "Research Intern (full-time Jun–Aug 2026, part-time Aug 2026–Jan 2027)",
+      "url": "https://www.teraspatial.ai/",
+      "startDate": "2026-06-01",
+      "endDate": "2027-01-01",
+      "summary": "Agentic AI and wireless digital twins",
+      "highlights": [
+        "Agentic AI: Developed the agent layer of TeraTwin, TeraSpatial's AI-driven wireless digital twin: agents that plan and execute network optimization studies end to end and learn from their outcomes, rather than only answering questions.",
+        "Indoor network calibration and planning: Developed and stress-tested the twin's greenfield and brownfield optimization workflows and applied them for enterprise customers, calibrating site-specific twins against their site surveys.",
+        "Customer collaboration: Worked directly with enterprise customers in regular meetings, scoping requirements, presenting study results, and iterating with their teams on recommendations fitted to their resources and coverage needs.",
+        "Platform integrations: Extended the twin's reach by integrating open-source RAN stacks and non-terrestrial network models into the cloud pipeline."
       ]
     },
     {
@@ -55,8 +76,7 @@
       "endDate": "2025-08-01",
       "summary": "Summer research internship",
       "highlights": [
-        "Developed a large-scale multimodal digital twin dataset pipeline.",
-        "Used the dataset to pretrain environment-aware foundation models for communication and sensing."
+        "Multi-modal digital twins: Built a pipeline for generating site-specific multi-modal digital twin datasets and pretrained a model that uses the static scene as a prior, closing the gap between low- and high-resolution multi-view sensing."
       ]
     },
     {
@@ -65,63 +85,61 @@
       "url": "https://www.fau.eu/",
       "startDate": "2022-09-01",
       "endDate": "2022-11-01",
-      "summary": "Advisor: Professor Ralf Mueller",
+      "summary": "Advisor: Professor Ralf Müller",
       "highlights": [
-        "Designed and simulated algorithms for RIS-aided MIMO communication under limited CSI."
+        "RIS precoding: Designed precoding algorithms for RIS-aided MIMO under limited CSI using convex optimization."
       ]
     }
   ],
   "volunteer": [
     {
-      "organization": "Arizona State University, Tempe, United States",
+      "organization": "Arizona State University and ITU",
       "location": "Tempe, Arizona, United States",
       "position": "Competition Organizer",
-      "url": "#",
+      "url": "https://lwm-wireless.net/challenge",
       "startDate": "2025-05-01",
       "endDate": "2025-10-01",
-      "summary": "LWMMulti-Task Optimization Challenge",
+      "summary": "LWM Multi-Task Optimization Challenge",
       "highlights": [
-        "Co-organized the ITU Large Wireless Models challenge.",
-        "Prepared the competition package, supported participants, and evaluated submissions from 65 teams."
+        "Co-organized the ITU Large Wireless Models challenge: built the competition package of datasets and baselines, supported participants, and evaluated submissions from 65 teams.",
+        "Delivered the closing talk at the ITU-hosted event in Johannesburg, South Africa (remote), presenting the challenge results and announcing the winners."
       ]
     },
     {
-      "organization": "Arizona State University, Tempe, United States",
-      "location": "Tempe, Arizona, United States",
+      "organization": "IEEE Journals and Conferences",
+      "location": "",
       "position": "Peer Reviewer",
       "url": "#",
       "startDate": "2024-01-01",
       "endDate": "",
       "summary": "Professional service",
       "highlights": [
-        "Journals: IEEE TCCN, IEEE TCOM, IEEE TSP, IEEE TWC.",
-        "Conferences: IEEE SPAWC, IEEE ICC."
+        "Journals: TWC (13), TCOM (8), TCCN (4), TSP (3), TMLCN (3), TGCN (2), JSAC, JSTSP, WCL, OJ-COMS (1 each).",
+        "Conferences: SPAWC, ICC, ICCCN."
       ]
     },
     {
-      "organization": "University of Tehran, Tehran, Iran",
+      "organization": "University of Tehran",
       "location": "Tehran, Iran",
       "position": "Teaching Assistant",
-      "url": "#",
+      "url": "https://ut.ac.ir/en",
       "startDate": "2022-09-01",
       "endDate": "2023-01-01",
       "summary": "Courses: Neural Networks, Advanced Communication Theory",
       "highlights": [
-        "Prepared a hands-on introduction to reinforcement learning with Python.",
-        "Designed assignments and graded work for more than 80 students."
+        "Designed a hands-on Python reinforcement learning module and graded coursework for 80+ students."
       ]
     },
     {
-      "organization": "Ferdowsi University of Mashhad, Mashhad, Iran",
+      "organization": "Ferdowsi University of Mashhad",
       "location": "Mashhad, Iran",
       "position": "Teaching Assistant",
-      "url": "#",
+      "url": "https://um.ac.ir/en",
       "startDate": "2017-09-01",
       "endDate": "2021-01-01",
-      "summary": "Courses in circuits, signals and systems, communication systems, electrical engineering, and general mathematics",
+      "summary": "Courses: Electrical Circuits, Signals and Systems, Principles of Communication Systems",
       "highlights": [
-        "Tutored approximately 60 students per semester.",
-        "Supported weekly sessions, graded assignments, and prepared quizzes and projects."
+        "Tutored 60+ students per semester, led problem-solving sessions, and prepared quizzes and projects."
       ]
     }
   ],
@@ -134,7 +152,7 @@
       "studyType": "Doctor of Philosophy",
       "startDate": "2024-01-01",
       "endDate": "",
-      "score": "3.97/4.00",
+      "score": "",
       "courses": [
         "Supervisor: Professor Ahmed Alkhateeb"
       ]
@@ -147,9 +165,9 @@
       "studyType": "Master of Science",
       "startDate": "2020-11-01",
       "endDate": "2023-09-01",
-      "score": "3.75/4.00",
+      "score": "",
       "courses": [
-        "Thesis: Joint active and passive beamforming via reduced channel state information in reconfigurable intelligent surface assisted multiuser multiple input multiple output systems.",
+        "Thesis: Joint active and passive beamforming with reduced CSI in RIS-aided multiuser MIMO systems.",
         "Supervisor: Professor Amir Masoud Rabiei"
       ]
     },
@@ -161,7 +179,7 @@
       "studyType": "Bachelor of Science",
       "startDate": "2016-09-01",
       "endDate": "2020-09-01",
-      "score": "3.19/4.00",
+      "score": "",
       "courses": [
         "Thesis: Detection, demodulation, and displaying digital video broadcasting terrestrial television signals with software defined radio.",
         "Supervisor: Professor Mehdi Saberi"
@@ -184,66 +202,74 @@
       "summary": "Recognized as a finalist in the national competition."
     }
   ],
-  "certificates": [],
+  "certificates": [
+    {
+      "name": "U.S. Patent Application No. 19/333,849 — Large wireless model (LWM): A foundation model for wireless environments",
+      "date": "2026-01-01",
+      "issuer": "A. Alkhateeb, S. Alikhani, and G. Charan",
+      "url": "#",
+      "icon": "fa-solid fa-file-contract"
+    }
+  ],
   "publications": [
     {
-      "name": "Large Wireless Model (LWM): A Foundation Model for Wireless Channels",
-      "publisher": "arXiv.org",
-      "releaseDate": "2024-01-01",
-      "url": "https://arxiv.org/abs/2411.08872",
-      "summary": "S. Alikhani, G. Charan, A. Alkhateeb."
+      "name": "DiMTE: Directed model-transfer estimation for wireless datasets",
+      "publisher": "International Conference on Learning Representations (ICLR)",
+      "releaseDate": "2027-01-01",
+      "url": "https://openreview.net/forum?id=2GSCKShKJZ",
+      "summary": "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb."
     },
     {
-      "name": "Digital Twin Aided RIS Communication: Robust Beamforming and Interference Management",
-      "publisher": "2024 IEEE 100th Vehicular Technology Conference (VTC2024-Fall)",
-      "releaseDate": "2024-01-01",
-      "url": "https://arxiv.org/abs/2406.04188",
-      "summary": "S. Alikhani, A. Alkhateeb."
+      "name": "LWM-TF: A wireless foundation model on 5G NR time-frequency resource grids",
+      "publisher": "IEEE Journal of Selected Topics in Signal Processing (to appear)",
+      "releaseDate": "2027-01-01",
+      "url": "https://arxiv.org/abs/2610.21013",
+      "summary": "N. Kim, S. Alikhani, and A. Alkhateeb."
     },
     {
-      "name": "Digital Twin Aided Channel Estimation: Zone-Specific Subspace Prediction and Calibration",
-      "publisher": "2025 IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)",
-      "releaseDate": "2025-01-01",
-      "url": "https://arxiv.org/abs/2501.02758",
-      "summary": "S. Alikhani, A. Alkhateeb."
-    },
-    {
-      "name": "Wireless Dataset Similarity: Measuring Distances in Supervised and Unsupervised Machine Learning",
-      "publisher": "arXiv.org",
-      "releaseDate": "2026-01-01",
-      "url": "https://arxiv.org/abs/2601.01023",
-      "summary": "J. Morais, S. Alikhani, A. Malhotra, S. Hamidi-Rad, A. Alkhateeb."
+      "name": "LWM-CDE: A representation space for wireless data reasoning and transferability",
+      "publisher": "arXiv preprint arXiv:2605.24077",
+      "releaseDate": "2026-05-01",
+      "url": "https://arxiv.org/abs/2605.24077",
+      "summary": "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb."
     },
     {
       "name": "LWM-Temporal: Sparse spatio-temporal attention for wireless channel representation learning",
-      "publisher": "Submitted to IEEE ICC",
+      "publisher": "IEEE ICC",
       "releaseDate": "2026-01-01",
-      "url": "#",
+      "url": "https://arxiv.org/abs/2603.10024",
       "summary": "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb."
     },
     {
       "name": "LWM-Spectro: A foundation model for wireless baseband signal spectrograms",
-      "publisher": "Submitted to IEEE ICC",
+      "publisher": "IEEE ICC",
       "releaseDate": "2026-01-01",
-      "url": "#",
+      "url": "https://huggingface.co/wi-lab/lwm-spectro",
       "summary": "N. Kim, S. Alikhani, and A. Alkhateeb."
     },
     {
+      "name": "Wireless dataset similarity: Measuring distances in supervised and unsupervised machine learning",
+      "publisher": "arXiv preprint arXiv:2601.01023",
+      "releaseDate": "2026-01-01",
+      "url": "https://arxiv.org/abs/2601.01023",
+      "summary": "J. Morais, S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb."
+    },
+    {
       "name": "LWM: A pre-trained wireless foundation model for universal feature extraction",
-      "publisher": "IEEE ICMLCN",
+      "publisher": "IEEE ICMLCN, pp. 1-6",
       "releaseDate": "2025-01-01",
-      "url": "#",
-      "summary": "S. Alikhani, G. Charan, and A. Alkhateeb, pp. 1-6."
+      "url": "https://doi.org/10.1109/ICMLCN64995.2025.11140266",
+      "summary": "S. Alikhani, G. Charan, and A. Alkhateeb."
     },
     {
       "name": "Digital twin aided channel estimation: Zone specific subspace prediction and calibration",
-      "publisher": "IEEE ICMLCN",
+      "publisher": "IEEE ICMLCN, pp. 1-6",
       "releaseDate": "2025-01-01",
-      "url": "#",
-      "summary": "S. Alikhani and A. Alkhateeb, pp. 1-6."
+      "url": "https://doi.org/10.1109/ICMLCN64995.2025.11140101",
+      "summary": "S. Alikhani and A. Alkhateeb."
     },
     {
-      "name": "Large wireless model: A foundation model for wireless channels",
+      "name": "Large wireless model (LWM): A foundation model for wireless channels",
       "publisher": "arXiv preprint arXiv:2411.08872",
       "releaseDate": "2024-11-01",
       "url": "https://arxiv.org/abs/2411.08872",
@@ -253,22 +279,22 @@
       "name": "A dataset similarity evaluation framework for wireless communications and sensing",
       "publisher": "Asilomar Conference on Signals, Systems, and Computers",
       "releaseDate": "2024-01-01",
-      "url": "#",
+      "url": "https://doi.org/10.1109/IEEECONF60004.2024.10942657",
       "summary": "J. Morais, S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb."
     },
     {
       "name": "Digital twin aided reconfigurable intelligent surface communication: Robust beamforming and interference management",
-      "publisher": "IEEE VTC",
+      "publisher": "IEEE VTC, pp. 1-6",
       "releaseDate": "2024-01-01",
-      "url": "#",
-      "summary": "S. Alikhani and A. Alkhateeb, pp. 1-6."
+      "url": "https://doi.org/10.1109/VTC2024-Fall63153.2024.10757495",
+      "summary": "S. Alikhani and A. Alkhateeb."
     },
     {
       "name": "Digital twin for spectrum sharing and coexistence: Coordinating the uncoordinated",
-      "publisher": "IEEE SPAWC",
+      "publisher": "IEEE SPAWC, pp. 796-800",
       "releaseDate": "2024-01-01",
-      "url": "#",
-      "summary": "S. Alikhani and A. Alkhateeb, pp. 796-800."
+      "url": "https://doi.org/10.1109/SPAWC60668.2024.10694568",
+      "summary": "S. Alikhani and A. Alkhateeb."
     }
   ],
   "skills": [
@@ -281,23 +307,14 @@
         "MATLAB",
         "PyTorch",
         "TensorFlow",
+        "Hugging Face Transformers",
         "CVX",
         "Wireless InSite",
         "Sionna-RT",
         "CARLA Simulator",
-        "Blender"
-      ]
-    },
-    {
-      "name": "Soft",
-      "level": "",
-      "icon": "fa-solid fa-people-group",
-      "keywords": [
-        "Problem solving",
-        "Teamwork",
-        "Communication",
-        "Leadership",
-        "Adaptability"
+        "Blender",
+        "OpenAirInterface",
+        "O-RAN RIC"
       ]
     }
   ],
@@ -307,62 +324,13 @@
       "name": "Research Interests",
       "icon": "fa-solid fa-satellite-dish",
       "keywords": [
-        "Wireless communications",
-        "Mathematical optimization",
-        "Machine learning",
-        "Digital twins"
+        "Foundation models for wireless communication and sensing",
+        "Digital twins and sim-to-real calibration",
+        "Dataset similarity and transferability for wireless ML",
+        "Agentic AI for network optimization"
       ]
     }
   ],
   "references": [],
-  "projects": [
-    {
-      "name": "Precoding with reduced CSI in RIS-aided MIMO",
-      "summary": "Studied precoding strategies for RIS-assisted MIMO systems under limited CSI using convex optimization tools.",
-      "highlights": [],
-      "url": "#"
-    },
-    {
-      "name": "Proactive eavesdropping in RIS-assisted communications",
-      "summary": "Developed optimization-based methods for proactive eavesdropping using alternating optimization and semidefinite relaxation.",
-      "highlights": [],
-      "url": "#"
-    },
-    {
-      "name": "Music genre classification and clustering",
-      "summary": "Built a dataset of Persian songs, extracted features, and performed supervised and unsupervised learning for music genre analysis.",
-      "highlights": [],
-      "url": "#"
-    },
-    {
-      "name": "Low-complexity non-convex optimization",
-      "summary": "Designed an RL-based algorithm for non-convex optimization in RIS-aided communications and compared it with conventional methods.",
-      "highlights": [],
-      "url": "#"
-    },
-    {
-      "name": "Simulation of signal processing papers",
-      "summary": "Reproduced published results on semi-blind channel estimation and adaptive beamforming with MATLAB-based simulations.",
-      "highlights": [],
-      "url": "#"
-    },
-    {
-      "name": "Smart restaurant model",
-      "summary": "Designed a prototype with a website, RFID-based entry, database-backed ordering, and a customer notification pipeline.",
-      "highlights": [],
-      "url": "#"
-    },
-    {
-      "name": "Detection and demodulation of DVB-T signals",
-      "summary": "Implemented demodulation, error correction, and decompression of digital video broadcasting terrestrial signals using software defined radio.",
-      "highlights": [],
-      "url": "#"
-    },
-    {
-      "name": "Network design",
-      "summary": "Designed and simulated network architectures with VLANs, spanning tree, subnetting, trunking, FTP, and OSPF routing in Cisco Packet Tracer.",
-      "highlights": [],
-      "url": "#"
-    }
-  ]
+  "projects": []
 }
