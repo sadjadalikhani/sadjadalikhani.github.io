@@ -1,6 +1,6 @@
 /*******************************************************************************
- * Terminal theme — old-school monospace look layered over al-folio.
- * Light mode: paper terminal. Dark mode: phosphor green on near-black.
+ * CRT terminal rebuild — the whole site renders as a phosphor terminal.
+ * Default ("dark"): green phosphor. Toggle ("light"): amber phosphor.
  ******************************************************************************/
 
 $term-font:
@@ -13,44 +13,70 @@ $term-font:
   "Liberation Mono",
   monospace;
 
+/* Amber phosphor (the "light" slot — still a dark CRT) */
 :root,
 html[data-theme="light"] {
-  color-scheme: only light;
-  --global-bg-color: #fbfbf7;
-  --global-card-bg-color: #fbfbf7;
-  --global-text-color: #1a1a1a;
-  --global-text-color-light: #555550;
-  --global-theme-color: #1a7f37;
-  --global-hover-color: #1a7f37;
-  --global-hover-text-color: #fbfbf7;
-  --global-highlight-color: #1a7f37;
-  --global-divider-color: rgba(26, 26, 26, 0.25);
-  --global-footer-bg-color: #1a1a1a;
-  --global-footer-text-color: #9a9a92;
-  --global-footer-link-color: #3fb950;
+  color-scheme: dark;
+  --global-bg-color: #100c02;
+  --global-card-bg-color: #100c02;
+  --global-code-bg-color: #1a1404;
+  --global-text-color: #e8d8b0;
+  --global-text-color-light: #a08f66;
+  --global-theme-color: #ffb000;
+  --global-hover-color: #ffb000;
+  --global-hover-text-color: #100c02;
+  --global-highlight-color: #ffb000;
+  --global-divider-color: rgba(255, 176, 0, 0.3);
+  --global-footer-bg-color: #0a0801;
+  --global-footer-text-color: #a08f66;
+  --global-footer-link-color: #ffb000;
+  --term-glow: rgba(255, 176, 0, 0.18);
+  --term-dim: rgba(255, 176, 0, 0.55);
 }
 
+/* Green phosphor (default / "dark") */
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #0d1117;
-  --global-card-bg-color: #0d1117;
-  --global-code-bg-color: #161b22;
-  --global-text-color: #c9d1d9;
-  --global-text-color-light: #8b949e;
-  --global-theme-color: #3fb950;
-  --global-hover-color: #3fb950;
-  --global-hover-text-color: #0d1117;
-  --global-highlight-color: #3fb950;
-  --global-divider-color: rgba(201, 209, 217, 0.25);
-  --global-footer-bg-color: #010409;
-  --global-footer-text-color: #8b949e;
-  --global-footer-link-color: #3fb950;
+  --global-bg-color: #0a0f0a;
+  --global-card-bg-color: #0a0f0a;
+  --global-code-bg-color: #101810;
+  --global-text-color: #b8e0b8;
+  --global-text-color-light: #6f9a6f;
+  --global-theme-color: #3fff6f;
+  --global-hover-color: #3fff6f;
+  --global-hover-text-color: #0a0f0a;
+  --global-highlight-color: #3fff6f;
+  --global-divider-color: rgba(63, 255, 111, 0.3);
+  --global-footer-bg-color: #060a06;
+  --global-footer-text-color: #6f9a6f;
+  --global-footer-link-color: #3fff6f;
+  --term-glow: rgba(63, 255, 111, 0.15);
+  --term-dim: rgba(63, 255, 111, 0.55);
+}
+
+/* ---------------------------------------------------------------- base --- */
+
+html {
+  background: var(--global-bg-color);
 }
 
 body {
   font-family: $term-font;
   font-size: 0.95rem;
-  letter-spacing: 0;
+  text-shadow: 0 0 6px var(--term-glow);
+  background: var(--global-bg-color);
+}
+
+/* CRT scanlines + vignette over everything */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.14) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, transparent 60%, rgba(0, 0, 0, 0.35) 100%);
 }
 
 h1,
@@ -64,21 +90,79 @@ h6,
 .post-title,
 .btn {
   font-family: $term-font;
+  color: var(--global-text-color);
 }
 
-/* Markdown-style heading markers */
-.post h1:not(.post-title)::before,
-.post h2:not(.post-title)::before {
+/* ------------------------------------------------------ terminal frame --- */
+
+.container.mt-5,
+main.container {
+  border: 1px solid var(--term-dim);
+  padding: 0 1.5rem 1.5rem;
+  margin-bottom: 3rem;
+  background: var(--global-bg-color);
+}
+
+.container.mt-5::before,
+main.container::before {
+  content: "┌── sadjad@asu : ~ ──────────────────────── bash ── 80×24 ──┐";
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 0 -1.5rem 1.25rem;
+  padding: 0.35rem 1rem;
+  border-bottom: 1px solid var(--term-dim);
+  color: var(--global-text-color-light);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+}
+
+/* ----------------------------------------------------------- nav bar ----- */
+
+.navbar {
+  box-shadow: none !important;
+  border-bottom: 1px double var(--term-dim);
+  background-color: var(--global-bg-color) !important;
+}
+
+.navbar .nav-link,
+.navbar-brand {
+  font-family: $term-font;
+  text-decoration: none;
+  color: var(--global-text-color) !important;
+}
+
+.navbar-brand::before {
+  content: "~$ ";
+  color: var(--global-theme-color);
+}
+
+.navbar .nav-item.active .nav-link,
+.navbar .nav-link:hover {
+  color: var(--global-theme-color) !important;
+}
+
+.navbar .nav-item.active .nav-link::before {
+  content: "[";
+}
+
+.navbar .nav-item.active .nav-link::after {
+  content: "]";
+}
+
+/* ----------------------------------------------------------- headings ---- */
+
+.post h1:not(.post-title):not(.card-title)::before,
+.post h2:not(.post-title):not(.card-title)::before {
   content: "## ";
   color: var(--global-theme-color);
 }
 
-.post h3::before {
+.post h3:not(.card-title)::before {
   content: "### ";
   color: var(--global-theme-color);
 }
 
-/* Prompt + blinking cursor on page titles */
 h1.post-title::before {
   content: "$ ";
   color: var(--global-theme-color);
@@ -102,7 +186,20 @@ h1.post-title::before {
   animation: term-blink 1.1s step-end infinite;
 }
 
-/* Kill the modern: no rounded corners, no shadows */
+/* ------------------------------------------------------- prompt lines ---- */
+
+.term-line {
+  margin: 1.75rem 0 0.75rem;
+  color: var(--global-text-color);
+
+  .term-prompt {
+    color: var(--global-theme-color);
+    font-weight: bold;
+  }
+}
+
+/* --------------------------------------------------------- flatten UI ---- */
+
 .card,
 .card-img-top,
 .card img,
@@ -112,25 +209,43 @@ h1.post-title::before {
 iframe,
 .repositories img,
 .hf-repo-card,
-.news table,
 img.preview {
   border-radius: 0 !important;
   box-shadow: none !important;
 }
 
-.card {
-  border: 1px solid var(--global-divider-color);
+.card,
+.hf-repo-card {
+  border: 1px solid var(--term-dim);
+  background: var(--global-card-bg-color);
 }
 
 .card.hoverable:hover {
-  box-shadow: none !important;
   border-color: var(--global-theme-color);
 }
 
-/* Links: underlined; hover = inverse video */
+/* CRT-tint the profile photo */
+.profile img {
+  filter: grayscale(1) sepia(0.4) hue-rotate(60deg) brightness(0.95) contrast(1.05);
+  border: 1px solid var(--term-dim);
+}
+
+html[data-theme="light"] .profile img {
+  filter: grayscale(1) sepia(0.6) hue-rotate(-10deg) brightness(0.95);
+}
+
+/* Project thumbnails: dim to sit on the dark bg */
+.card-img-top {
+  filter: invert(0.92) hue-rotate(180deg) saturate(1.4);
+  border-bottom: 1px solid var(--term-dim);
+}
+
+/* --------------------------------------------------------------- links --- */
+
 a,
 .post a,
 article a {
+  color: var(--global-theme-color);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -139,29 +254,36 @@ a:hover {
   color: var(--global-hover-text-color) !important;
   background-color: var(--global-theme-color);
   text-decoration: none;
+  text-shadow: none;
 }
 
-.navbar .nav-link,
-.navbar-brand,
+.navbar a,
 .pagination a,
 .card a,
-.social a {
+.social a,
+.projects a,
+a:has(.card) {
   text-decoration: none;
 }
 
-/* Flat navbar with a rule under it */
-.navbar {
-  box-shadow: none !important;
-  border-bottom: 1px solid var(--global-divider-color);
-  background-color: var(--global-bg-color) !important;
+/* Card-wrapping links: no inverse-video flood on hover */
+a:has(.card):hover,
+.projects a:hover {
+  background: transparent;
+  color: inherit !important;
 }
 
-.navbar-brand::before {
-  content: "~/";
+.card .card-title,
+.card .card-text {
+  color: var(--global-text-color);
+}
+
+.card:hover .card-title {
   color: var(--global-theme-color);
 }
 
-/* Old-school rules and tables */
+/* ------------------------------------------------------------- details --- */
+
 hr {
   border: 0;
   border-top: 1px dashed var(--global-divider-color);
@@ -180,16 +302,23 @@ table td {
 ::selection {
   background: var(--global-theme-color);
   color: var(--global-hover-text-color);
+  text-shadow: none;
 }
 
-/* About page tweaks inherit the terminal look */
-.about-page {
-  h2 {
-    border-bottom: 1px dashed var(--global-divider-color);
-  }
+.post .interests-list li::before {
+  content: ">";
+  color: var(--global-theme-color);
+  font-weight: bold;
+}
 
-  .interests-list li::before {
-    content: ">";
-    font-weight: bold;
-  }
+.about-page h2 {
+  border-bottom: 1px dashed var(--global-divider-color);
+}
+
+footer,
+footer.fixed-bottom,
+.footer {
+  background: var(--global-footer-bg-color) !important;
+  color: var(--global-footer-text-color);
+  font-family: $term-font;
 }
