@@ -13,3 +13,8 @@ I co-organized the first Large Wireless Models (LWM) challenge together with the
 - **Community support.** Hosted office hours, published troubleshooting notes, and mentored student teams across five continents.
 
 Sixty-five teams submitted final solutions, yielding new metrics for foundation-model readiness in wireless systems. We open-sourced the materials at <https://lwm-wireless.net/challenge> and continue to integrate the best ideas back into the LWM roadmap.
+
+## resources
+
+- Challenge page: [lwm-wireless.net/challenge](https://lwm-wireless.net/challenge)
+- Competition package: [huggingface.co/wi-lab/lwm-competition-2025](https://huggingface.co/wi-lab/lwm-competition-2025)
