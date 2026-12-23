@@ -2,6 +2,7 @@
 layout: page
 title: Large Wireless Model (LWM) Foundation Stack
 description: A universal wireless representation learner covering baseband, spectrogram, and ray-tracing modalities.
+img: assets/img/projects/lwm.svg
 importance: 1
 category: work
 related_publications: true

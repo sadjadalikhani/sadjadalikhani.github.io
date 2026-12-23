@@ -2,6 +2,7 @@
 layout: page
 title: Dataset Similarity & Transfer Estimation (DiMTE)
 description: Quantifying transferability between wireless datasets — from similarity metrics to DiMTE, a directed transfer-risk estimator (ICLR 2027).
+img: assets/img/projects/dimte.svg
 importance: 3
 category: work
 related_publications: true

@@ -2,6 +2,7 @@
 layout: page
 title: Agentic AI for Wireless Digital Twins
 description: Agents that plan, execute, and learn from network optimization studies inside TeraTwin, an AI-driven wireless digital twin.
+img: assets/img/projects/teratwin.svg
 importance: 5
 category: work
 ---
