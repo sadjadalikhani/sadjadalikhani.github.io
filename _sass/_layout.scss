@@ -76,37 +76,42 @@ body.sticky-bottom-footer {
   }
 }
 
-// LWM resources pill links
-.lwm-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 1rem 0 1.5rem;
-}
-
-.lwm-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.35rem 0.9rem;
-  border-radius: 999px;
-  border: 1px solid var(--global-divider-color);
-  font-size: 0.9rem;
-  text-decoration: none;
-  color: var(--global-text-color);
-  background-color: var(--global-card-bg-color);
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
-    transform 0.15s ease;
-
-  &:hover {
-    color: var(--global-hover-text-color);
-    background-color: var(--global-theme-color);
-    border-color: var(--global-theme-color);
-    text-decoration: none;
-    transform: translateY(-1px);
+// Landing page refinements — minimal, professional
+.about-page {
+  .post-header .desc {
+    font-size: 1.05rem;
+    color: var(--global-text-color-light);
   }
 
-  &.primary {
-    border-color: var(--global-theme-color);
+  article > .clearfix > p {
+    line-height: 1.75;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+    letter-spacing: 0.01em;
+    margin-top: 2.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .interests-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+
+    li {
+      padding: 0.3rem 0;
+      padding-left: 1.1rem;
+      position: relative;
+
+      &::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: var(--global-theme-color);
+      }
+    }
   }
 }
 

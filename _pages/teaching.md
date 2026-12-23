@@ -1,24 +1,23 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching & mentorship
-description: Courses and programs I support at Arizona State University and previously in Iran.
+title: teaching & service
+description: Teaching, mentorship, and professional service.
 nav: false
 ---
 
-## Arizona State University
+## Competition organization
 
-- **Wireless Intelligence Lab mentoring (2024 – present).** Support new Ph.D./M.S. students as they onboard to the LWM codebase, review experiment plans, and co-author documentation for our internal bootcamps.
-- **Competition mentorship.** Guided 65 teams during the 2025 LWM multi-task optimization challenge—answering technical questions, providing debugging tips, and hosting weekly office hours.
+**LWM Multi-Task Optimization Challenge** (ASU & ITU, May–Oct 2025). Co-organized the ITU Large Wireless Models challenge: built the competition package of datasets and baselines, supported participants, and evaluated submissions from 65 teams. Delivered the closing talk at the ITU-hosted event in Johannesburg, South Africa (remote).
 
-## University of Tehran — Teaching Assistant (Sept 2022 – Jan 2023)
+## Peer review
 
-- Neural Networks: delivered a reinforcement learning mini-bootcamp in Python, created an end-to-end assignment, and graded work for 80+ students.
-- Helped modernize the course GitHub repository and added automated tests so students received rapid feedback on their implementations.
+Reviewer for IEEE and Springer Nature journals and conferences since 2024, including IEEE TWC, TCOM, TCCN, TSP, TMLCN, TGCN, JSAC, JSTSP, WCL, OJ-COMS, and npj Wireless Technology; conference reviewing for ICCCN, SPAWC, and ICC.
 
-## Ferdowsi University of Mashhad — Teaching Assistant (2017 – 2021)
+## Teaching
 
-- Courses: Electrical Circuits II, Signals and Systems, Principles of Communication Systems, Principles of Electrical Engineering, and General Mathematics.
-- Organized weekly problem-solving sessions for classes of ~60 students, ran exam-prep workshops, and produced projects, quizzes, and grading rubrics.
+**University of Tehran — Teaching Assistant** (Sep 2022 – Jan 2023). Neural Networks and Advanced Communication Theory: designed a hands-on Python reinforcement learning module and graded coursework for 80+ students.
+
+**Ferdowsi University of Mashhad — Teaching Assistant** (Sep 2017 – Jan 2021). Electrical Circuits, Signals and Systems, and Principles of Communication Systems: tutored 60+ students per semester, led problem-solving sessions, and prepared quizzes and projects.
 
 If you are interested in guest lectures, student mentorship, or new competition tracks, feel free to reach out via email.

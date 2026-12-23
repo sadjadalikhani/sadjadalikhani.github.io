@@ -2,7 +2,6 @@
 layout: page
 title: Digital Twin Aided Channel Estimation
 description: Zone-specific subspace prediction and calibration strategies for RIS-assisted networks.
-img: assets/img/10.jpg
 importance: 2
 category: work
 related_publications: true

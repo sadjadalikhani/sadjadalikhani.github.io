@@ -2,7 +2,6 @@
 layout: page
 title: LWM Multi-Task Optimization Challenge 2025
 description: A community benchmark co-organized with ITU to evaluate foundation models on real-world wireless workloads.
-img: assets/img/4.jpg
 importance: 4
 category: work
 ---
