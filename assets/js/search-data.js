@@ -275,7 +275,7 @@ ninja.data = [{
         
           title: "Sparse Spatio-Temporal Attention (SSTA)",
         
-        description: "LWM-Temporal -- Introducing the first physics-informed efficient attention",
+        description: "LWM-Temporal — sparse spatio-temporal attention for wireless channel representation learning",
         section: "Posts",
         handler: () => {
           
@@ -297,7 +297,7 @@ ninja.data = [{
         
           title: "Dataset Distancing",
         
-        description: "Introducing an asymmetric task-specific/-agnostic dataset distancing framework",
+        description: "An asymmetric, task-specific and task-agnostic framework for measuring distances between wireless datasets",
         section: "Posts",
         handler: () => {
           
