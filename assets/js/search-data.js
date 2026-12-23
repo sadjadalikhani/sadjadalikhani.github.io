@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "publications",
-          description: "Peer-reviewed papers and preprints, newest first. Also on Google Scholar.",
+          description: "Peer-reviewed papers and preprints, newest first. Full list on Google Scholar.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
