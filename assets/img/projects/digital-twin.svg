@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#fafafa"/>
+  <g stroke="#e8e8e8" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200M200 0V675M400 0V675M600 0V675M800 0V675M1000 0V675"/>
+  </g>
+  <!-- city blocks -->
+  <g fill="#dee2e6" stroke="#adb5bd" stroke-width="3">
+    <rect x="160" y="330" width="130" height="200"/>
+    <rect x="330" y="260" width="110" height="270"/>
+    <rect x="480" y="370" width="140" height="160"/>
+    <rect x="660" y="300" width="110" height="230"/>
+  </g>
+  <!-- base station -->
+  <g stroke="#343a40" stroke-width="6" fill="none">
+    <path d="M940 530V300M915 530h50"/>
+    <circle cx="940" cy="280" r="18" fill="#343a40"/>
+  </g>
+  <!-- rays -->
+  <g stroke="#b509ac" stroke-width="4" fill="none" opacity="0.75">
+    <path d="M940 285 L 620 370"/>
+    <path d="M940 285 L 770 300 L 560 420"/>
+    <path d="M940 285 Q 700 150 445 262"/>
+    <path d="M940 285 L 820 460 L 625 480"/>
+  </g>
+  <!-- wave arcs -->
+  <g stroke="#b509ac" stroke-width="4" fill="none" opacity="0.5">
+    <path d="M905 250 A 50 50 0 0 1 905 315"/>
+    <path d="M880 230 A 80 80 0 0 1 880 335"/>
+  </g>
+</svg>

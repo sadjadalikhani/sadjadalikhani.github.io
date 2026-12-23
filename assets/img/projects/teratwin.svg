@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#fafafa"/>
+  <g stroke="#e8e8e8" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200M200 0V675M400 0V675M600 0V675M800 0V675M1000 0V675"/>
+  </g>
+  <!-- floorplan -->
+  <g fill="none" stroke="#adb5bd" stroke-width="4">
+    <rect x="220" y="180" width="760" height="330"/>
+    <path d="M460 180V390M460 390H220M700 510V300M700 300H980M460 390H610"/>
+  </g>
+  <!-- access points + coverage -->
+  <g>
+    <circle cx="360" cy="280" r="12" fill="#b509ac"/>
+    <circle cx="360" cy="280" r="60" fill="#b509ac" opacity="0.12"/>
+    <circle cx="360" cy="280" r="100" fill="#b509ac" opacity="0.07"/>
+    <circle cx="840" cy="410" r="12" fill="#b509ac"/>
+    <circle cx="840" cy="410" r="60" fill="#b509ac" opacity="0.12"/>
+    <circle cx="840" cy="410" r="100" fill="#b509ac" opacity="0.07"/>
+  </g>
+  <!-- agent loop -->
+  <defs>
+    <marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#343a40"/></marker>
+  </defs>
+  <g fill="none" stroke="#343a40" stroke-width="6">
+    <path d="M600 95 A 95 70 0 1 1 599 95" marker-end="url(#m2)" transform="translate(0 -15)"/>
+  </g>
+  <text x="600" y="640" font-family="monospace" font-size="34" fill="#343a40" text-anchor="middle">plan → simulate → learn</text>
+</svg>

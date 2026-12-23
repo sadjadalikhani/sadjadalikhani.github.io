@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#fafafa"/>
+  <g stroke="#e8e8e8" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200M200 0V675M400 0V675M600 0V675M800 0V675M1000 0V675"/>
+  </g>
+  <!-- embedding clusters -->
+  <g fill="#b509ac" opacity="0.85">
+    <circle cx="290" cy="210" r="13"/><circle cx="330" cy="250" r="10"/><circle cx="255" cy="265" r="11"/><circle cx="310" cy="300" r="9"/><circle cx="360" cy="205" r="8"/>
+  </g>
+  <g fill="#6c757d" opacity="0.8">
+    <circle cx="880" cy="190" r="12"/><circle cx="930" cy="230" r="9"/><circle cx="845" cy="245" r="10"/><circle cx="905" cy="280" r="8"/>
+  </g>
+  <g fill="#2a9d8f" opacity="0.8">
+    <circle cx="560" cy="470" r="12"/><circle cx="615" cy="500" r="10"/><circle cx="530" cy="520" r="9"/><circle cx="590" cy="545" r="8"/><circle cx="650" cy="460" r="7"/>
+  </g>
+  <!-- transformer block -->
+  <g fill="none" stroke="#343a40" stroke-width="5">
+    <rect x="500" y="170" width="200" height="130" rx="16"/>
+    <path d="M540 235h120M540 265h120M540 205h120" stroke-width="4" opacity="0.6"/>
+  </g>
+  <g stroke="#b509ac" stroke-width="4" fill="none" opacity="0.7">
+    <path d="M370 240 Q 440 230 495 225"/>
+    <path d="M705 230 Q 770 220 835 225"/>
+    <path d="M600 305 Q 600 380 590 455"/>
+  </g>
+</svg>
