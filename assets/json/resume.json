@@ -6,7 +6,7 @@
     "email": "alikhani@asu.edu",
     "phone": "",
     "url": "https://sadjadalikhani.github.io/",
-    "summary": "PhD candidate working on wireless communications, representation learning, and digital twins. Built LWM, the first pre-trained foundation model for wireless channels (5,000+ Hugging Face downloads, U.S. patent application); 250+ citations; first-author ICLR paper; research internships at Nokia Bell Labs and TeraSpatial.",
+    "summary": "PhD candidate working on wireless communications, representation learning, and digital twins. Built LWM, the first pre-trained foundation model for wireless channels (14,000+ Hugging Face downloads, U.S. patent application); 250+ citations; first-author ICLR paper; research internships at Nokia Bell Labs and TeraSpatial.",
     "location": {
       "city": "Tempe",
       "countryCode": "US",
@@ -49,7 +49,7 @@
       "endDate": "",
       "summary": "Advisor: Professor Ahmed Alkhateeb",
       "highlights": [
-        "Foundation models: Built LWM, the first pre-trained foundation model for wireless channels, and led its extension into a model family spanning temporal, spectrogram, time-frequency, and representation-space variants; released publicly on Hugging Face with more than 5,000 downloads and filed as a U.S. patent application.",
+        "Foundation models: Built LWM, the first pre-trained foundation model for wireless channels, and led its extension into a model family spanning temporal, spectrogram, time-frequency, and representation-space variants; released publicly on Hugging Face with 14,000+ downloads, filed as a U.S. patent application, and built on or benchmarked by 34 independent studies worldwide.",
         "Transferability: Co-developed a dataset similarity framework for wireless ML and extended it into DiMTE (ICLR 2027), a directed transfer-risk estimator that ranks candidate training datasets by predicted performance on the target deployment, without training a model per dataset.",
         "Digital twins: Developed methods that treat a ray-traced replica of a real site as a prior on its wireless channels, replacing costly over-the-air acquisition and calibrating it with sparse real measurements to close the sim-to-real gap."
       ]
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "organization": "IEEE and Springer Nature Journals and Conferences",
+      "organization": "IEEE, Springer Nature, and Elsevier",
       "location": "",
       "position": "Peer Reviewer",
       "url": "#",
@@ -114,8 +114,8 @@
       "endDate": "",
       "summary": "Professional service",
       "highlights": [
-        "Journals: TWC (13), TCOM (8), TCCN (4), TSP (3), TMLCN (3), TGCN (2), JSAC, JSTSP, WCL, OJ-COMS, npj Wireless Technology (1 each).",
-        "Conferences: ICCCN (4), SPAWC (2), ICC (2)."
+        "Journals (41 reviews): TWC (13), TCOM (8), TCCN (4), TSP (3), TMLCN (3), TGCN (2), Computer Networks (2), npj Wireless Technology (2), JSAC, JSTSP, WCL, OJ-COMS (1 each).",
+        "Conferences (11 reviews): ICC (4), ICCCN (4), SPAWC (2), GLOBECOM Workshops (1)."
       ]
     },
     {
@@ -221,9 +221,9 @@
     },
     {
       "name": "LWM-TF: A wireless foundation model on 5G NR time-frequency resource grids",
-      "publisher": "IEEE Journal of Selected Topics in Signal Processing (to appear)",
-      "releaseDate": "2027-01-01",
-      "url": "https://arxiv.org/abs/2610.21013",
+      "publisher": "IEEE Journal of Selected Topics in Signal Processing",
+      "releaseDate": "2026-12-01",
+      "url": "https://doi.org/10.1109/JSTSP.2026.3768059",
       "summary": "N. Kim, S. Alikhani, and A. Alkhateeb."
     },
     {

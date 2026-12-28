@@ -3,7 +3,7 @@ permalink: /llms.txt
 ---
 # Sadjad Alikhani
 
-> Personal academic website of Sadjad Alikhani, Ph.D. candidate in Electrical Engineering at Arizona State University's Wireless Intelligence Lab (advisor: Prof. Ahmed Alkhateeb). Research: wireless communications, representation learning, and digital twins. Creator of LWM, the first pre-trained foundation model for wireless channels (5,000+ Hugging Face downloads, U.S. Patent Application No. 19/333,849). First-author ICLR 2027 paper (DiMTE). Research internships at Nokia Bell Labs and TeraSpatial.
+> Personal academic website of Sadjad Alikhani, Ph.D. candidate in Electrical Engineering at Arizona State University's Wireless Intelligence Lab (advisor: Prof. Ahmed Alkhateeb). Research: wireless communications, representation learning, and digital twins. Creator of LWM, the first pre-trained foundation model for wireless channels (14,000+ Hugging Face downloads, U.S. Patent Application No. 19/333,849). First-author ICLR 2027 paper (DiMTE). Research internships at Nokia Bell Labs and TeraSpatial.
 
 This site is fully static and open to crawlers. All content may be fetched directly.
 
@@ -27,7 +27,7 @@ This site is fully static and open to crawlers. All content may be fetched direc
 ## Key facts
 
 - Ph.D. candidate, Electrical Engineering, Arizona State University (Jan 2024–present)
-- Built LWM, the first pre-trained wireless channel foundation model, extended into a family: LWM-Temporal (ICC 2026), LWM-Spectro (ICC 2026), LWM-TF (IEEE JSTSP 2027), LWM-CDE
+- Built LWM, the first pre-trained wireless channel foundation model, extended into a family: LWM-Temporal (ICC 2026), LWM-Spectro (ICC 2026), LWM-TF (IEEE JSTSP 2026), LWM-CDE
 - DiMTE: directed model-transfer estimation for wireless datasets, ICLR 2027
 - Research intern, TeraSpatial (2026–2027): agentic AI for wireless digital twins (TeraTwin)
 - Research intern, Nokia Bell Labs (2025): multi-modal digital twin datasets and pretraining

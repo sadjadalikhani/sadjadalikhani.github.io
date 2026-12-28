@@ -57,7 +57,7 @@ The resulting checkpoints power multiple publications (LWM, LWM-Temporal, LWM-Sp
 | [LWM 1.0 / 1.1](https://huggingface.co/wi-lab/lwm) | Spatial-frequency channels | ICMLCN 2025 · [arXiv:2411.08872](https://arxiv.org/abs/2411.08872) |
 | [LWM-Temporal](https://huggingface.co/wi-lab/lwm-temporal) | Channel sequences in time | ICC 2026 · [arXiv:2603.10024](https://arxiv.org/abs/2603.10024) |
 | [LWM-Spectro](https://huggingface.co/wi-lab/lwm-spectro) | Baseband spectrograms | ICC 2026 |
-| LWM-TF | 5G NR time-frequency grids | IEEE JSTSP 2027 · [arXiv:2610.21013](https://arxiv.org/abs/2610.21013) |
+| LWM-TF | 5G NR time-frequency grids | IEEE JSTSP 2026 · [DOI](https://doi.org/10.1109/JSTSP.2026.3768059) · [arXiv:2610.21013](https://arxiv.org/abs/2610.21013) |
 | LWM-CDE | Representation space | [arXiv:2605.24077](https://arxiv.org/abs/2605.24077) |
 
 ## try it live

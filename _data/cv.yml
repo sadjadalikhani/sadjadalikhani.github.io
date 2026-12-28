@@ -21,7 +21,7 @@
 - title: Summary
   type: list
   contents:
-    - "PhD candidate working on wireless communications, representation learning, and digital twins. Built LWM, the first pre-trained foundation model for wireless channels (5,000+ Hugging Face downloads, U.S. patent application); 250+ citations; first-author ICLR paper; research internships at Nokia Bell Labs and TeraSpatial."
+    - "PhD candidate working on wireless communications, representation learning, and digital twins. Built LWM, the first pre-trained foundation model for wireless channels (14,000+ Hugging Face downloads, U.S. patent application); 250+ citations; first-author ICLR paper; research internships at Nokia Bell Labs and TeraSpatial."
 
 - title: Research Interests
   type: list
@@ -59,7 +59,7 @@
       institution: Arizona State University, Tempe, United States
       year: Jan 2024 - Present
       description:
-        - "Foundation models: Built LWM, the first pre-trained foundation model for wireless channels, and led its extension into a model family spanning temporal, spectrogram, time-frequency, and representation-space variants; released publicly on Hugging Face with more than 5,000 downloads and filed as a U.S. patent application."
+        - "Foundation models: Built LWM, the first pre-trained foundation model for wireless channels, and led its extension into a model family spanning temporal, spectrogram, time-frequency, and representation-space variants; released publicly on Hugging Face with 14,000+ downloads, filed as a U.S. patent application, and built on or benchmarked by 34 independent studies worldwide."
         - "Transferability: Co-developed a dataset similarity framework for wireless ML and extended it into DiMTE (ICLR 2027), a directed transfer-risk estimator that ranks candidate training datasets by predicted performance on the target deployment, without training a model per dataset."
         - "Digital twins: Developed methods that treat a ray-traced replica of a real site as a prior on its wireless channels, replacing costly over-the-air acquisition and calibrating it with sparse real measurements to close the sim-to-real gap."
     - title: Research Intern (full-time Jun-Aug 2026, part-time Aug 2026 - Jan 2027)
@@ -87,9 +87,9 @@
     - year: 2027
       items:
         - "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, DiMTE: Directed model-transfer estimation for wireless datasets, in International Conference on Learning Representations (ICLR)."
-        - "N. Kim, S. Alikhani, and A. Alkhateeb, LWM-TF: A wireless foundation model on 5G NR time-frequency resource grids, in IEEE Journal of Selected Topics in Signal Processing (to appear), arXiv:2610.21013."
     - year: 2026
       items:
+        - "N. Kim, S. Alikhani, and A. Alkhateeb, LWM-TF: A wireless foundation model on 5G NR time-frequency resource grids, in IEEE Journal of Selected Topics in Signal Processing, doi: 10.1109/JSTSP.2026.3768059."
         - "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, LWM-CDE: A representation space for wireless data reasoning and transferability, arXiv preprint arXiv:2605.24077."
         - "S. Alikhani, A. Malhotra, S. Hamidi-Rad, and A. Alkhateeb, LWM-Temporal: Sparse spatio-temporal attention for wireless channel representation learning, in IEEE ICC."
         - "N. Kim, S. Alikhani, and A. Alkhateeb, LWM-Spectro: A foundation model for wireless baseband signal spectrograms, in IEEE ICC."
@@ -122,11 +122,11 @@
         - "LWM Multi-Task Optimization Challenge: Co-organized the ITU Large Wireless Models challenge: built the competition package of datasets and baselines, supported participants, and evaluated submissions from 65 teams."
         - "Closing talk: Delivered the closing talk at the ITU-hosted event in Johannesburg, South Africa (remote), presenting the challenge results and announcing the winners."
     - title: Peer Reviewer
-      institution: IEEE and Springer Nature Journals and Conferences
+      institution: IEEE, Springer Nature, and Elsevier Journals and Conferences
       year: Jan 2024 - Present
       description:
-        - "Journals: TWC (13), TCOM (8), TCCN (4), TSP (3), TMLCN (3), TGCN (2), JSAC, JSTSP, WCL, OJ-COMS, npj Wireless Technology (1 each)."
-        - "Conferences: ICCCN (4), SPAWC (2), ICC (2)."
+        - "Journals (41 reviews): TWC (13), TCOM (8), TCCN (4), TSP (3), TMLCN (3), TGCN (2), Computer Networks (2), npj Wireless Technology (2), JSAC, JSTSP, WCL, OJ-COMS (1 each)."
+        - "Conferences (11 reviews): ICC (4), ICCCN (4), SPAWC (2), GLOBECOM Workshops (1)."
     - title: Teaching Assistant
       institution: University of Tehran, Tehran, Iran
       year: Sep 2022 - Jan 2023
